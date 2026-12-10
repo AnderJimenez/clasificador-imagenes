@@ -1,5 +1,6 @@
 # clasificador-imagenes
 Clases: Florero, Barro y Taza.
+
 Fotos: 30 c/u + 5 c/u 
 
 Exactitud: 
